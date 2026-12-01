@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Account, billing or API questions
-    url: mailto:support@handlehaul.com
-    about: Email support for anything about your account, credits or keys.
+    url: https://handlehaul.com/contact
+    about: Email support@handlehaul.com for anything about your account, credits or keys.
   - name: Report a security vulnerability
     url: https://github.com/handlehaul/.github/blob/main/SECURITY.md
     about: Please do not open a public issue for security problems.
