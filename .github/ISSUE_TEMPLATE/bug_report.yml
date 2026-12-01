@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in an SDK, the MCP server or the skill does not work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never paste an API key. For account or billing questions, email support@handlehaul.com. For security problems, see SECURITY.md.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - handlehaul-js
+        - handlehaul-python
+        - handlehaul-mcp (MCP server)
+        - handlehaul-skill
+        - REST API
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: SDK version, MCP client and version, or skill commit.
+      placeholder: e.g. handlehaul-python 1.2.0, Claude Code 2.x
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal example
+      description: The smallest code or prompt that shows the problem.
+      render: shell
+  - type: input
+    id: request-id
+    attributes:
+      label: request_id
+      description: From meta.request_id or error.request_id in the response, if you have one.
+      placeholder: req_…

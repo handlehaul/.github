@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest an improvement to an SDK, the MCP server or the skill.
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - handlehaul-js
+        - handlehaul-python
+        - handlehaul-mcp (MCP server)
+        - handlehaul-skill
+        - REST API
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The task or question behind the request.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would help?
+      description: The change you have in mind, and anything you tried instead.
