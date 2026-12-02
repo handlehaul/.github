@@ -20,7 +20,7 @@
 ## Start
 
 ```bash
-curl "https://api.handlehaul.com/v1/users/natgeo/following" \
+curl "https://api.handlehaul.com/v1/instagram/users/natgeo/following" \
   -H "X-Api-Key: $HANDLEHAUL_API_KEY"
 ```
 
