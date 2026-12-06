@@ -1,3 +1,5 @@
+<a href="https://handlehaul.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/handlehaul/.github/main/.github/assets/logo-on-dark.png"><img src="https://raw.githubusercontent.com/handlehaul/.github/main/.github/assets/logo.png" alt="HandleHaul" width="233" height="48"></picture></a>
+
 # HandleHaul
 
 **Give us a handle, we haul back the data.** HandleHaul is an API for public Instagram and TikTok data: profiles, followers and following in Instagram's real newest-first order, posts, reels, stories, comments, hashtags, sounds, search and TikTok transcripts. One API key, cursor pagination, clean JSON.
