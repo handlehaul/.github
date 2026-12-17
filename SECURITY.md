@@ -20,7 +20,7 @@ We acknowledge reports within 3 business days, keep you updated while we work on
 
 ## Guidelines
 
-- Test only with accounts and API keys you own. Sandbox (`kd_test_`) keys are the safest way to test.
+- Test only with accounts and API keys you own. Sandbox (`hh_test_`) keys are the safest way to test.
 - Do not access, change or delete data that is not yours, and stop as soon as you reach someone else's data.
 - Do not run denial-of-service tests, spam, social engineering or physical attacks.
 - Give us reasonable time to fix the issue before you disclose it.
@@ -29,4 +29,4 @@ If you act in good faith within these guidelines, we will not pursue legal actio
 
 ## Leaked API keys
 
-If you find a HandleHaul API key (`kd_live_…`) in a public place, email support@handlehaul.com with the location. Key owners can revoke or rotate a key in the dashboard at any time.
+If you find a HandleHaul API key (`hh_live_…`, or `kd_live_…` on older keys) in a public place, email support@handlehaul.com with the location. Key owners can revoke or rotate a key in the dashboard at any time.
