@@ -4,7 +4,7 @@
 
 **Give us a handle, we haul back the data.** HandleHaul is one API for public social media data: Instagram and TikTok profiles, followers and following, posts, reels, stories, comments, hashtags, sounds, search and transcripts, plus YouTube, Reddit, X, Telegram, Bluesky, Pinterest, Threads, Twitch, Snapchat, Facebook, SoundCloud and Linktree in beta. One API key, cursor pagination, clean JSON.
 
-- **1 credit per successful call.** Failed calls and cache hits are free. Plans, or pay as you go from $20. [Pricing](https://handlehaul.com/pricing)
+- **1 credit per successful call.** Failed calls are free. Plans, or pay as you go from $20. [Pricing](https://handlehaul.com/pricing)
 - **Built for apps and AI agents.** REST, OpenAPI 3.1 and a hosted MCP server for Claude, Cursor, VS Code and more.
 - **Public data only.** Private accounts are never reachable.
 
